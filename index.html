@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tetris game</title>
+    <link href="./src/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1 class="title">🧩 TETRIS</h1>
+
+      <div class="game-over" id="gameOverMessage">
+        <h2>GAME OVER</h2>
+        <p id="finalScore"></p>
+      </div>
+
+      <div class="controls">
+        <h3>⌨️ Управление:</h3>
+        <div>← → Движение | ↑ Поворот | ↓ Падение | Space Hard Drop</div>
+      </div>
+
+      <div class="game-content">
+        <canvas id="gameCanvas" width="200" height="400"></canvas>
+        <div class="info-panel">
+          <div class="info-box">
+            <div class="info-label">Очки</div>
+            <div class="info-value" id="score">0</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">Уровень</div>
+            <div class="info-value" id="level">1</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">Линий</div>
+            <div class="info-value" id="lines">0</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">Следующая</div>
+            <div class="next-piece">
+              <canvas id="nextCanvas" width="80" height="80"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button class="btn" id="pauseBtn">⏸ Пауза</button>
+        <button class="btn" id="resumeBtn">▶ Продолжить</button>
+        <button class="btn btn-restart" id="restartBtn">🔄 Новая игра</button>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
